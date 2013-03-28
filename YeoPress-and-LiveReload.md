@@ -2,7 +2,7 @@ Once you have run YeoPress to scaffold out your WordPress site you should have a
 
     <script src="http://yourserver.com:35729/livereload.js?snipver=1"></script>
 
-This line loads the required javascript to run LiveReload.  Make sure that the url is correct and that the port number (the part like this `:35729`) matches the number that is output when you start the grunt task.
+This line loads the required javascript to run LiveReload.  Make sure that the url is correct *(matches where your WordPress install is)* and that the port number (the part like this `:35729`) matches the number that is output when you start the grunt task.
 
 Ok, so now that you have the script tag on the page, change directory into your theme directory and start the grunt task:
 

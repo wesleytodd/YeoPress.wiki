@@ -1,1 +1,1 @@
-Welcome to the YeoPress wiki!
+Welcome to the YeoPress wiki!There isnt much here yet, but anything that you would like to know, please feel free to submit an issue tagged as a 'documentation request' and I will try and write something up.

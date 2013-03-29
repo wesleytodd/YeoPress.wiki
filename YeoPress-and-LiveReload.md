@@ -1,4 +1,4 @@
-Once you have run YeoPress to scaffold out your WordPress site you should have a template installed with a `Gruntfile.js`.  For the rest of this page we are going to assume you used the default YeoPress theme, or something with a similar configuration.  If you take a look in the `wp-content/themes/your-theme/footer.php` file you will see something like this in the footer:
+Once you have setup your database and run YeoPress to scaffold out your WordPress site you should have a template installed with a `Gruntfile.js`.  For the rest of this page we are going to assume you used the default YeoPress theme, or something with a similar configuration.  If you take a look in the `wp-content/themes/your-theme/footer.php` file you will see something like this in the footer:
 
     <script src="http://yourserver.com:35729/livereload.js?snipver=1"></script>
 

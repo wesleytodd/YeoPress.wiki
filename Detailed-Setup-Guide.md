@@ -16,7 +16,7 @@ YeoPress can be run on your personal computer or a remote development server.  T
 
 Installing Node.js is simple, just [download the installer for your platform](http://nodejs.org/download/), and run it.  Or, if you are on Linux (and you aren't asking how stupid I think you are), [go here](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager).
 
-Once you have your software installed, you need to create a database for WrodPress to use.  This can be done with [PHPMyAdmin](http://www.phpmyadmin.net/home_page/index.php), [Navicat](http://www.navicat.com/) or any other database administraion software.  Be sure to keep track of the username, password and database name for when you run YeoPress.  More information on how to setup a database for WordPress can be [found here](http://codex.wordpress.org/Installing_WordPress#Step_2:_Create_the_Database_and_a_User).
+Once you have your software installed, you need to create a database for WordPress to use.  This can be done with [PHPMyAdmin](http://www.phpmyadmin.net/home_page/index.php), [Navicat](http://www.navicat.com/) or any other database administraion software.  Be sure to keep track of the username, password and database name for when you run YeoPress.  More information on how to setup a database for WordPress can be [found here](http://codex.wordpress.org/Installing_WordPress#Step_2:_Create_the_Database_and_a_User).
 
 Now that you have everything installed for WordPress and Node you can install Yeoman (run this on the command line):
 

@@ -2,7 +2,7 @@ Once you have setup your database and run YeoPress to scaffold out your WordPres
 
     wp_register_script('livereload', 'http://yourserver.com:35729/livereload.js?snipver=1', null, false, true);
 
-This line loads the required javascript to run LiveReload.  This script is served up by the `grunt-contirb-livereload` task on whichever server you have setup YeoPress on, over a custom port specified in the [LiveReload grunt task](https://npmjs.org/package/grunt-contrib-livereload).  This port also serves the websocket connection that LiveReload uses to to refresh the page when files are changed.  Make sure that the url is correct *(matches where your WordPress install is located)* and that the port number (the part like this `:35729`) matches the number that is output when you start the grunt task.
+This line loads the required javascript to run LiveReload.  This script is served up by the `grunt-contrib-livereload` task on whichever server you have setup YeoPress on, over a custom port specified in the [LiveReload grunt task](https://npmjs.org/package/grunt-contrib-livereload).  This port also serves the websocket connection that LiveReload uses to to refresh the page when files are changed.  Make sure that the url is correct *(matches where your WordPress install is located)* and that the port number (the part like this `:35729`) matches the number that is output when you start the grunt task.
 
 Ok, so now that you have the script tag on the page, change directory into your theme directory and start the grunt task:
 

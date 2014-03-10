@@ -22,7 +22,7 @@ Now that you have everything installed for WordPress and Node you can install Ye
 
 	$ npm install -g yo grunt bower
 
-This will download and install all the global node packages you need to run YeoPress.  After that completes, you need to install YeoPress in the directory you wany to install WordPress into.  To do that, change directory into that directory and run `npm install generator-wordpress`:
+This will download and install all the global node packages you need to run YeoPress.  After that completes, you need to install YeoPress in the directory you want to install WordPress into.  To do that, change directory into that directory and run `npm install generator-wordpress`:
 
 	$ cd /path/to/your/server/root
 	$ npm install generator-wordpress

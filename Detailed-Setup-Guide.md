@@ -7,7 +7,7 @@ There are only a few basic steps required to setup a WordPress site using YeoPre
 5. Run YeoPress
 6. Self-Actualization
 
-YeoPress can be run on your personal computer or a remote development server.  To get your environment setup, I would reccoment following a dedicated tutorial on setting up a server on your platform.  There are too many variations to cover here, but the gist is that you need some variation of LAMP/MAMP/WAMP setup before you can run WordPress.  If you are working locally, remember to [add a hosts file entry](http://en.wikipedia.org/wiki/Hosts_file) for your local url. One of these guides might help:
+YeoPress can be run on your personal computer or a remote development server.  To get your environment setup, I would recommend following a dedicated tutorial on setting up a server on your platform.  There are too many variations to cover here, but the gist is that you need some variation of LAMP/MAMP/WAMP setup before you can run WordPress.  If you are working locally, remember to [add a hosts file entry](http://en.wikipedia.org/wiki/Hosts_file) for your local url. One of these guides might help:
 
 - [Installing WordPress Locally on Your Mac With MAMP](http://codex.wordpress.org/Installing_WordPress_Locally_on_Your_Mac_With_MAMP)
 - [First Moments with MAMP](http://css-tricks.com/video-screencasts/86-mamp/)
